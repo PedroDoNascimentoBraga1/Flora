@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flora - Alunos Cadastrados</title>
+    <link href="https://fonts.googleapis.com/css2?family=Arbutus+Slab&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../style/sytyle.css">
+
+    <style>
+        .students-grid {
+            display: grid;
+            /* Tenta encaixar o máximo de cards com no mínimo 450px cada */
+            grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .student-card {
+            border: 1px solid #000;
+            border-radius: 20px;
+            background-color: transparent;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .card-header {
+            padding: 20px 25px;
+            border-bottom: 1px solid #000;
+        }
+
+        .card-header h3 {
+            font-size: 2.2rem;
+            font-weight: 400;
+            color: #000;
+        }
+
+        .card-section {
+            padding: 20px 25px;
+        }
+
+        .card-section.student-info {
+            border-bottom: 1px solid #000;
+        }
+
+        .card-section p {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            color: #000;
+        }
+
+        .responsible-title {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            display: block;
+            color: #000;
+        }
+
+        .icon-text {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        .icon-text img {
+            width: 24px; /* Tamanho fixo para os ícones de email/tel */
+            height: auto;
+        }
+
+        .icon-text span {
+            font-size: 1.4rem;
+        }
+
+        /* Ajuste para telas menores */
+        @media (max-width: 600px) {
+            .students-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <aside>
+        <div class="sidebar-header">
+            <img src="../images/minisoon.png" alt="Logo" class="profile-img">
+            <div class="brand-info">
+                <h2>Flora</h2>
+                <p>Plataforma pedagógica</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><img src="../images/Layout.png"> Painel</a></li>
+                <li><a href="cadastro-aluno.html"><img src="../images/User.png"> Cadastro de alunos</a></li>
+                <li><a href="cadastro-professor.html"><img src="../images/User plus.png"> Cadastro de professores</a></li>
+                <li><a href="alunos.html"><img src="../images/Users.png"> Alunos</a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="profile-img" style="display: flex; align-items: center; justify-content: center; background: #A5B47C; color: #707957; font-size: 1.5rem;">P</div>
+            <div class="footer-info">
+                <h3>Equipe Pedagógica</h3>
+                <p>Acesso administrativo</p>
+            </div>
+        </div>
+    </aside>
+
+    <main>
+        <h1>Alunos<br>cadastrados</h1>
+
+        <section class="students-grid">
+            <article class="student-card">
+                <div class="card-header">
+                    <h3>Lucas Cristina</h3>
+                </div>
+                <div class="card-section student-info">
+                    <p><strong>Nome:</strong> Lucas do nascimento cristina</p>
+                    <p><strong>Nascimento:</strong> 08/11/2005</p>
+                    <p><strong>Status:</strong> ---</p>
+                </div>
+                <div class="card-section">
+                    <strong class="responsible-title">Responsável</strong>
+                    <p>Leandro de Souza Braga</p>
+                    <div class="icon-text">
+                        <img src="../images/Mail.png" alt="Email"> 
+                        <span>Leandro@gmail.com</span>
+                    </div>
+                    <div class="icon-text">
+                        <img src="../images/Phone.png" alt="Telefone"> 
+                        <span>(21) 12324-5678</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="student-card">
+                <div class="card-header">
+                    <h3>Steffany Braga</h3>
+                </div>
+                <div class="card-section student-info">
+                    <p><strong>Nome:</strong> Steffany Albuquerque Braga</p>
+                    <p><strong>Nascimento:</strong> 15/02/2008</p>
+                    <p><strong>Status:</strong> ---</p>
+                </div>
+                <div class="card-section">
+                    <strong class="responsible-title">Responsável</strong>
+                    <p>Luciene da Silva</p>
+                    <div class="icon-text">
+                        <img src="../images/Mail.png" alt="Email"> 
+                        <span>Leandro@gmail.com</span>
+                    </div>
+                    <div class="icon-text">
+                        <img src="../images/Phone.png" alt="Telefone"> 
+                        <span>(21) 12324-5678</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+</body>
+</html>

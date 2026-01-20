@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flora - Cadastro de Aluno</title>
+    <link href="https://fonts.googleapis.com/css2?family=Arbutus+Slab&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/sytyle.css"> 
+    <style>
+        /* Estilos do Formulário */
+        .form-card { background-color: var(--card-yellow); border-radius: 20px; padding: 40px; max-width: 1200px; }
+        .registration-form { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .input-group { display: flex; flex-direction: column; gap: 10px; }
+        .full-width { grid-column: span 2; }
+        .input-group label { font-size: 1.5rem; }
+        .required { color: #FF0000; }
+        .input-group input { padding: 15px; border-radius: 10px; border: 1px solid black; font-size: 1.2rem; font-family: inherit; }
+
+        /* Padronização do Bloco do Botão (Igual ao de Responsáveis) */
+        .submit-container {
+            background-color: var(--card-yellow);
+            border-radius: 20px;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            max-width: 1200px;
+            margin-top: 25px; /* Espaço entre o formulário e o botão */
+        }
+
+        .btn-flora {
+            background-color: var(--btn-teal);
+            color: white;
+            padding: 15px 100px;
+            border: none;
+            border-radius: 20px;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: transform 0.2s;
+            font-family: inherit;
+        }
+
+        .btn-flora:hover { transform: scale(1.02); }
+    </style>
+</head>
+<body>
+    <aside>
+        <div class="sidebar-header">
+            <img src="../images/minisoon.png" alt="Logo" class="profile-img">
+            <div class="brand-info">
+                <h2>Flora</h2>
+                <p>Plataforma pedagógica</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><img src="../images/Layout.png"> Painel</a></li>
+                <li><a href="cadastro-aluno.html"><img src="../images/User.png"> Cadastro de alunos</a></li>
+                <li><a href="cadastro-professor.html"><img src="../images/User plus.png"> Cadastro de professores</a></li>
+                <li><a href="alunos.html"><img src="../images/Users.png"> Alunos</a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="profile-img" style="display: flex; align-items: center; justify-content: center; background: #A5B47C; color: #707957; font-size: 1.5rem;">P</div>
+            <div class="footer-info"><h3>Equipe Pedagógica</h3><p>Acesso administrativo</p></div>
+        </div>
+    </aside>
+
+    <main>
+        <h1>Cadastro do<br>Aluno</h1>
+        <section class="form-card">
+            <h2>Informações do aluno</h2>
+            <form id="form-aluno" class="registration-form">
+                <div class="input-group full-width">
+                    <label for="nome">Nome completo do aluno <span class="required">*</span></label>
+                    <input type="text" id="nome" placeholder="Ex: João Pedro da Silva" required>
+                </div>
+                <div class="input-group">
+                    <label for="nascimento">Data de nascimento <span class="required">*</span></label>
+                    <input type="text" id="nascimento" placeholder="Ex: 10/05/2007" required>
+                </div>
+                <div class="input-group">
+                    <label for="turma">Turma <span class="required">*</span></label>
+                    <input type="text" id="turma" placeholder="Ex: 683" required>
+                </div>
+            </form>
+        </section>
+
+        <div class="submit-container">
+            <button type="submit" form="form-aluno" class="btn-flora">Salvar Cadastro</button>
+        </div>
+    </main>
+</body>
+</html>

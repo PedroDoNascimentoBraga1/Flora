@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flora - Painel de Controle</title>
+    <link href="https://fonts.googleapis.com/css2?family=Arbutus+Slab&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/sytyle.css"> <style>
+        /* Estilos específicos desta página */
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 40px; }
+        .card { padding: 30px; border-radius: 20px; display: flex; flex-direction: column; justify-content: space-between; min-height: 220px; }
+        .card .number { font-size: 4.5rem; font-weight: bold; }
+        .card.alunos { background-color: var(--card-green); }
+        .card.responsaveis { background-color: var(--card-yellow); }
+        .card.professores { background-color: var(--card-pink); }
+
+        .actions-section { background-color: var(--action-bg); padding: 30px; border-radius: 20px; }
+        .actions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+        .action-button { background-color: var(--btn-orange); border-radius: 15px; padding: 40px; text-align: center; border: none; cursor: pointer; font-size: 1.5rem; font-weight: bold; transition: transform 0.2s; font-family: inherit; }
+        .action-button:hover { transform: translateY(-3px); }
+        .action-button img { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <aside>
+        <div class="sidebar-header">
+            <img src="../images/minisoon.png" alt="Logo" class="profile-img">
+            <div class="brand-info">
+                <h2>Flora</h2>
+                <p>Plataforma pedagógica</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><img src="../images/Layout.png"> Painel</a></li>
+                <li><a href="cadastro.html"><img src="../images/User.png"> Cadastro de alunos</a></li>
+                <li><a href="#"><img src="../images/User plus.png"> Cadastro de professores</a></li>
+                <li><a href="#"><img src="../images/Users.png"> Alunos</a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="profile-img" style="display: flex; align-items: center; justify-content: center; background: #A5B47C; color: #707957; font-size: 1.5rem;">P</div>
+            <div class="footer-info">
+                <h3>Equipe Pedagógica</h3>
+                <p>Acesso administrativo</p>
+            </div>
+        </div>
+    </aside>
+
+    <main>
+        <h1>Painel de<br>Controle</h1>
+        <section class="stats-grid">
+            <article class="card alunos"><h3>Total de alunos</h3><span class="number">0</span><p>Alunos cadastrados</p></article>
+            <article class="card responsaveis"><h3>Responsáveis</h3><span class="number">0</span><p>Responderam</p></article>
+            <article class="card professores"><h3>Professores</h3><span class="number">0</span><p>Responderam</p></article>
+        </section>
+        <section class="actions-section">
+            <h2>Ações</h2>
+            <div class="actions-grid">
+                <button class="action-button"><div><img src="../images/Userbig.png"></div>Cadastro de aluno</button>
+                <button class="action-button"><div><img src="../images/List.png"></div>Ver todos os alunos</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

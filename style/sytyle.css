@@ -1,0 +1,100 @@
+/* style.css */
+:root {
+    --bg-main: #FFF4EA;
+    --sidebar-bg: #B4D4D3;
+    --sidebar-accent: #97C2C1;
+    --primary-dark: #304F55;
+    --card-green: #DCF3ED;
+    --card-yellow: #E8E0B0;
+    --card-pink: #EFCECB;
+    --action-bg: #FCD4A4;
+    --btn-orange: #FFBC69;
+    --input-border: #000000;
+}
+
+/* 1. RESET TOTAL: Garante que paddings não aumentem o tamanho dos elementos */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+/* 2. BODY: Bloqueia a rolagem da tela inteira */
+body {
+    font-family: 'Arbutus Slab', serif;
+    background-color: var(--bg-main);
+    display: grid;
+    grid-template-columns: 300px 1fr; /* Trava a primeira coluna em 300px */
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden; /* Impede scroll no corpo do site */
+}
+
+/* 3. ASIDE: Força a largura para nunca mudar */
+aside {
+    background-color: var(--sidebar-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 1px solid rgba(0,0,0,0.1);
+    
+    /* TRAVAS DE LARGURA */
+    width: 300px;
+    min-width: 300px; 
+    max-width: 300px;
+    height: 100vh;
+    flex-shrink: 0; /* Impede que o grid tente espremer o aside */
+}
+
+/* 4. MAIN: Onde a mágica do scroll acontece */
+main {
+    padding: 40px 60px;
+    height: 100vh;
+    /* overflow-y: scroll força a barra de rolagem a existir sempre, 
+       mesmo que não tenha conteúdo suficiente. Isso evita que o layout 
+       "pule" para o lado quando o scroll aparece em uma página e some na outra. */
+    overflow-y: scroll; 
+    overflow-x: hidden;
+}
+
+/* --- ELEMENTOS INTERNOS (Padronizados) --- */
+
+.sidebar-header, .sidebar-footer {
+    background-color: var(--sidebar-accent);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 120px; /* Altura fixa para os cabeçalhos da lateral */
+}
+
+.profile-img {
+    width: 60px;
+    height: 60px;
+    background: white;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+nav { padding: 20px; flex-grow: 1; }
+nav ul { list-style: none; }
+nav ul li a {
+    text-decoration: none;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--primary-dark);
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+nav ul li a:hover { background: rgba(255,255,255,0.3); }
+nav ul li img { width: 20px; height: 20px; flex-shrink: 0; }
+
+h1 {
+    font-family: 'Manjari', sans-serif;
+    font-size: 4rem;
+    margin-bottom: 40px;
+}
